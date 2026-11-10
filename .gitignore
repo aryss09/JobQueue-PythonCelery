@@ -1,61 +1,28 @@
-# =================================
-# PYTHON ENVIRONMENT
-# =================================
-
+# Virtual Environment
 venv/
 .venv/
 env/
 
-# =================================
-# PYTHON CACHE
-# =================================
-
+# Python Cache
 __pycache__/
 *.py[cod]
-*$py.class
 
-# =================================
-# LOG FILES
-# =================================
-
-*.log
-logs/*.log
-
-# =================================
-# ENVIRONMENT VARIABLES
-# =================================
-
+# Environment Variables
 .env
 .env.*
 !.env.example
 
-# =================================
-# BUILD FILES
-# =================================
+# Log Files
+*.log
 
-build/
-dist/
-*.egg-info/
-
-# =================================
-# CELERY
-# =================================
-
-celerybeat-schedule
-celerybeat-schedule.*
-
-# =================================
-# EDITOR
-# =================================
-
+# Editor
 .vscode/
 .idea/
 *.swp
-*.swo
 
-# =================================
-# SYSTEM FILES
-# =================================
-
+# System
 .DS_Store
 Thumbs.db
+
+# Celery
+celerybeat-schedule*
