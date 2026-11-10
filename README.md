@@ -49,10 +49,6 @@ client/
 
 ## Instalasi
 
-Clone repository:
-
-git clone https://github.com/USERNAME/JobQueue-PythonCelery.git
-
 Masuk direktori:
 
 cd JobQueue-PythonCelery
